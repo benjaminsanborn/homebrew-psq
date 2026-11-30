@@ -5,21 +5,21 @@
 class Psq < Formula
   desc "lightweight postgres monitor for the terminal"
   homepage ""
-  version "1.11.0"
+  version "1.12.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/benjaminsanborn/psq/releases/download/v1.11.0/psq_Darwin_x86_64.tar.gz"
-      sha256 "a392e758ae9c98ed59eed8a03640ab956200b64f6fbd4fd73d530afc5bce03ca"
+      url "https://github.com/benjaminsanborn/psq/releases/download/v1.12.0/psq_Darwin_x86_64.tar.gz"
+      sha256 "abf099ccdc811b79eaa94f8671f8c16856273734f536fdd91808d6942eb38616"
 
       define_method(:install) do
         bin.install "psq"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/benjaminsanborn/psq/releases/download/v1.11.0/psq_Darwin_arm64.tar.gz"
-      sha256 "bb08dd45a4835901e994bd441ab6855f40f3a7d426c56dfb0e5f8a2995b7b390"
+      url "https://github.com/benjaminsanborn/psq/releases/download/v1.12.0/psq_Darwin_arm64.tar.gz"
+      sha256 "2cbae9c0a55c73ea0769f324c69644c9dd250feb310180abeee3f24941ac3ef0"
 
       define_method(:install) do
         bin.install "psq"
@@ -29,15 +29,15 @@ class Psq < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/benjaminsanborn/psq/releases/download/v1.11.0/psq_Linux_x86_64.tar.gz"
-      sha256 "fac84669165c50ddb1295a735d1046aab4e971eece633ca7d11d4eca292a09df"
+      url "https://github.com/benjaminsanborn/psq/releases/download/v1.12.0/psq_Linux_x86_64.tar.gz"
+      sha256 "95bfeae02d3ec926db95944f1dbf2cd899b1e318f0e5c0a9bf15beb9c053adc4"
       define_method(:install) do
         bin.install "psq"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/benjaminsanborn/psq/releases/download/v1.11.0/psq_Linux_arm64.tar.gz"
-      sha256 "10137bbda5fb2806dc71b528a20b1eda9c4e71d9cd250212b5b3e1fb1c037b5d"
+      url "https://github.com/benjaminsanborn/psq/releases/download/v1.12.0/psq_Linux_arm64.tar.gz"
+      sha256 "a4b316abe753da642ac708d7c1086b9edc2116710757d205e5d0d4052f5b69fe"
       define_method(:install) do
         bin.install "psq"
       end
